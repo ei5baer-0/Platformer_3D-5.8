@@ -6,10 +6,6 @@
 
 </div>
 
-## Über das Projekt
-
-Dieser 2D Platformer soll ein Prototyp sein um die Grudsätze der Videospiel erstellung zu lernen. Dies war ein Projekt was im Rahmen des Semesterprojekt 3 Faches erstellet wurde in einem Team von 4 Mitglieder.
-
 ### Erstellt mit
 
 - [Unreal Engine](https://www.unrealengine.com/)
