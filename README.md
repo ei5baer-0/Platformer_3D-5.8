@@ -1,8 +1,8 @@
 <div align="center">
 
-# Bandalore
+# (No Name)
 
-**Ein Spiel Prototyp für Semesterprojekt 3 and der Hochschule Offenburg.**
+**Ein Spiel Prototyp um Unreal Engine und die Tools dahinter besser kennenzulernen.**
 
 </div>
 
