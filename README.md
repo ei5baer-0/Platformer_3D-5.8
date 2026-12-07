@@ -8,7 +8,7 @@
 
 ### Erstellt mit
 
-- [Unreal Engine](https://www.unrealengine.com/)
+- [Unreal Engine 5.8.4](https://www.unrealengine.com/)
 - [Blender](https://blender.org/)
 
 
@@ -16,4 +16,4 @@
 
 - Luis Friesen – [LinkedIn](https://www.linkedin.com/in/luis-friesen-42346b298/)
 </div>
-- Projektlink: [https://github.com/ei5baer-0/Bandalore](https://github.com/ei5baer-0/Bandalore)
+- Projektlink: https://github.com/ei5baer-0/Platformer_3D-5.8
