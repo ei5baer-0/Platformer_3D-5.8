@@ -116,7 +116,6 @@ void APlatformerGameMode::UpdateCamera()
 		return;
 	}
 
-	// 2. Sonst bevorzugt Spieler 1, wenn er lebt
 	if (IsAlive(MainPC->GetPawn()))
 	{
 		MainPC->SetViewTargetWithBlend(MainPC->GetPawn(), 0.5f);

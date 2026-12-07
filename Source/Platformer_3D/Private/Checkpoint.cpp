@@ -38,7 +38,7 @@ FTransform ACheckpoint::GetSpawnTransform(int32 PlayerIndex) const
 	if (SpawnPoints.IsValidIndex(PlayerIndex) && SpawnPoints[PlayerIndex])
 	{
 		const UArrowComponent* Point = SpawnPoints[PlayerIndex];
-		// Nur Position + Drehung, OHNE Skalierung
+
 		return FTransform(Point->GetComponentRotation(), Point->GetComponentLocation());
 	}
 	return FTransform(GetActorRotation(), GetActorLocation());
