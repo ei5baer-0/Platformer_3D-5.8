@@ -33,7 +33,7 @@
 | Camera Movement for dead Players | Done |
 | Extend Player Controller with "Sprint" | Done |
 | Checkpoint with Player Respawn | Done |
-| Enemies | Doing |
+| Enemies | Done? |
 | Health System | Doing |
 | Level is Finishible | ToDo |
 | More Enemietypes | ToDo |
