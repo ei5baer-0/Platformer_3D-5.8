@@ -30,6 +30,9 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "Respawn")
 	void RespawnDeadPlayers();
 
+	UFUNCTION(BlueprintCallable, Category = "Pause")
+	void RestartLevel();
+
 protected:
 	virtual void BeginPlay() override;
 	virtual AActor* ChoosePlayerStart_Implementation(AController* Player) override;

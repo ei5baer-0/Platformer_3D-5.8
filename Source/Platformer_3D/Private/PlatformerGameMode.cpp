@@ -12,7 +12,10 @@ void APlatformerGameMode::BeginPlay()
 	Super::BeginPlay();
 	for (int32 Index = 1; Index < NumPlayers; ++Index)
 	{
-		UGameplayStatics::CreatePlayer(this, Index, true);
+		if (!UGameplayStatics::GetPlayerController(this, Index))
+		{
+			UGameplayStatics::CreatePlayer(this, Index, true);
+		}
 	}
 
 	GetWorldTimerManager().SetTimer(CameraCheckTimer, this, &APlatformerGameMode::UpdateCamera, 0.2f, true);
@@ -195,4 +198,12 @@ void APlatformerGameMode::CheckpointReached(ACheckpoint* Checkpoint)
 {
 	ActiveCheckpoint = Checkpoint;
 	RespawnDeadPlayers();
+}
+
+void APlatformerGameMode::RestartLevel()
+{
+	ResumeGame();
+
+	const FString LevelName = UGameplayStatics::GetCurrentLevelName(this, true);
+	UGameplayStatics::OpenLevel(this, FName(*LevelName));
 }
